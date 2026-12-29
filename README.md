@@ -6,7 +6,7 @@
 
 This project explores employee attrition patterns, compares salary prediction models as a machine learning exercise, and develops a binary classification model for attrition analysis. It combines workforce analytics, statistics, data visualization, machine learning, and responsible business interpretation.
 
-This is an educational project, not an official IBM, WMATA, or university analysis.
+This is an educational project, not an official IBM or university analysis.
 
 ## Dataset
 
